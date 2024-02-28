@@ -1,5 +1,6 @@
 
-![DatabaseDiagram](https://github.com/Faselo0411/Ingenieria-de-software2/assets/161245164/c03f154a-f0b5-4d93-bc64-a5a936aac0b4)
+![DatabaseDiagram](https://github.com/Faselo0411/Ingenieria-de-software2/assets/161245164/a0fdc85f-8968-433c-b4be-f47e27a02feb)
+
 
 
 
