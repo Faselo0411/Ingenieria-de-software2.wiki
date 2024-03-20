@@ -4,7 +4,7 @@ Modelo Conceptual
 ----
 Análisis
 - [[Requerimientos]]
-- [[Historia de usuario]]
+- [[Historias de usuario]]
 - [[Backlog]]
 ----
 Diseño UML de la solución
