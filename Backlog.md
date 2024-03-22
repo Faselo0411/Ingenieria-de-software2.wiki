@@ -1,6 +1,6 @@
 | Prioridad | Id | Historia | PHU | Sprint 1 | Sprint 2 | Sprint 3 |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| 1 | HU001 | Solicitar una cita médica en cualquiera de las sedes de la EPS | 3 | ---- | ---- | ---- |
+| 1 | HU001 | Solicitar una cita médica en cualquiera de las sedes de la EPS | 5 | ---- | ---- | ---- |
 | 2 | HU002 | Cancelar una cita médica | 3 | ---- | ---- | ---- |
 | 3 | HU003 | Registrar la atención médica | 3 | ---- | ---- | ---- |
 | 4 | HU004 | Visualizar historial médico | 5 | ---- | ---- | ---- |
