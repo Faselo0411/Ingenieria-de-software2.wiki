@@ -1,0 +1,4 @@
+Dailys Sprint 1
+| No | Fecha - Hora | Evidencia |
+| ---- | ---- | ---- |
+| 1 | 04-04-2024 | [Daily 04-04-2024.pdf](https://github.com/Faselo0411/Ingenieria-de-software2/files/14878946/Daily.04-04-2024.pdf) |
