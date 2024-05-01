@@ -15,5 +15,5 @@ Sprint 1
 - [[Dailys]]
 ----
 Sprint 2
-- [[Dailys]]
+- [[Dailys 2]]
 - [[Planning]]
