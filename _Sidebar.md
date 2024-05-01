@@ -13,3 +13,7 @@ Diseño UML de la solución
 ----
 Sprint 1
 - [[Dailys]]
+----
+Sprint 2
+- [[Dailys]]
+- [[Planning]]
