@@ -5,6 +5,7 @@ Modelo Conceptual
 Análisis
 - [[Requerimientos]]
 - [[Historias de usuario]]
+- [[Flujo de Trabajo]]
 - [[Backlog]]
 ----
 Diseño UML de la solución
