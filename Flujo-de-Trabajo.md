@@ -1,0 +1,14 @@
+**Flujo de trabajo de Gitflow**
+
+Gitflow es un flujo de trabajo de Git heredado que fue en origen una estrategia innovadora y revolucionaria para gestionar ramas de Git. Gitflow ha perdido popularidad en beneficio de los [flujos de trabajo basados en troncos](https://www.atlassian.com/es/continuous-delivery/continuous-integration/trunk-based-development), que ahora se consideran prácticas recomendadas para el desarrollo continuo de software y las prácticas de [DevOps](https://www.atlassian.com/es/devops/what-is-devops). Además, puede ser difícil utilizar Gitflow con [CI/CD](https://www.atlassian.com/es/continuous-delivery). Esta entrada presenta el uso de Gitflow con fines de historial.
+
+¿Qué es Gitflow?
+
+Gitflow es un modelo alternativo de creación de ramas en Git en el que se utilizan ramas de función y varias ramas principales. Fue [Vincent Driessen en nvie](http://nvie.com/posts/a-successful-git-branching-model/) quien lo publicó por primera vez y quien lo popularizó. En comparación con el desarrollo basado en troncos, Gitflow tiene diversas ramas de más duración y mayores confirmaciones. Según este modelo, los desarrolladores crean una rama de función y retrasan su fusión con la rama principal del tronco hasta que la función está completa. Estas ramas de función de larga duración requieren más colaboración para la fusión y tienen mayor riesgo de desviarse de la rama troncal. También pueden introducir actualizaciones conflictivas.
+
+Gitflow puede utilizarse en proyectos que tienen un ciclo de publicación programado, así como para la [práctica recomendada de DevOps](https://www.atlassian.com/es/devops/what-is-devops/devops-best-practices) de [entrega continua](https://www.atlassian.com/es/continuous-delivery). Este flujo de trabajo no añade ningún concepto o comando nuevo, aparte de los que se necesitan para el [flujo de trabajo de ramas de función](https://www.atlassian.com/es/git/tutorials/comparing-workflows/feature-branch-workflow). Lo que hace es asignar funciones muy específicas a las distintas ramas y definir cómo y cuándo deben estas interactuar. Además de las ramas de función, utiliza ramas individuales para preparar, mantener y registrar publicaciones. Por supuesto, también puedes aprovechar todas las ventajas que aporta el flujo de trabajo de ramas de función: solicitudes de incorporación de cambios, experimentos aislados y una colaboración más eficaz.
+
+Ramas principales y de desarrollo
+
+En lugar de una única rama main, este flujo de trabajo utiliza dos ramas para registrar el historial del proyecto. La rama main o principal almacena el historial de publicación oficial y la rama develop o de desarrollo sirve como rama de integración para las funciones. Asimismo, conviene etiquetar todas las confirmaciones de la rama main con un número de versión.
+
